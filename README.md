@@ -1,49 +1,38 @@
-# 📚 Minha Biblioteca Pessoal
+# Minha Biblioteca Pessoal
 
-Sistema web simples para gerenciamento de leitura, desenvolvido como projeto de portfólio para o curso de Análise e Desenvolvimento de Sistemas (ADS). O objetivo é aplicar conceitos de CRUD (Create, Read, Update, Delete) utilizando Python e Framework Flask.
+> Aplicação web de CRUD para organizar livros lidos, com notas e comentários pessoais. Projeto de portfólio do curso de Análise e Desenvolvimento de Sistemas.
 
-## 🚀 Funcionalidades
+![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-API-000000?logo=flask&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-DB-003B57?logo=sqlite&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?logo=bootstrap&logoColor=white)
 
-O sistema permite o controle completo dos livros lidos:
+## Funcionalidades
 
-* **Cadastrar:** Adicionar novos livros com Título, Autor, Nota e Comentários pessoais.
-* **Listar:** Visualizar todos os livros salvos em uma tabela organizada.
-* **Editar:** Atualizar informações de um livro caso tenha errado algo ou mudado de opinião sobre a nota.
-* **Excluir:** Remover livros da lista.
+- **Cadastrar:** título, autor, nota e comentários.
+- **Listar:** todos os livros em uma tabela organizada.
+- **Editar:** atualizar dados e notas.
+- **Excluir:** remover livros da lista.
 
-## 🛠️ Tecnologias Utilizadas
+## Stack
 
-* **Python 3:** Linguagem principal do backend.
-* **Flask:** Microframework web para criar as rotas e gerenciar a aplicação.
-* **SQLAlchemy:** ORM (Object-Relational Mapping) para gerenciar o banco de dados SQL com código Python.
-* **SQLite:** Banco de dados leve e local (arquivo `biblioteca.db`).
-* **Bootstrap 5:** Framework CSS para estilização responsiva e componentes visuais (Tabelas, Cards, Botões).
-* **HTML5 / Jinja2:** Estrutura das páginas e templates dinâmicos.
+- Python 3 e Flask nas rotas da aplicação.
+- SQLAlchemy como ORM e SQLite como banco local (`biblioteca.db`).
+- HTML5 com Jinja2 nos templates.
+- Bootstrap 5 para a interface responsiva.
 
-## 📦 Como rodar o projeto localmente
+## Como executar
 
-1.  **Clone o repositório:**
-    ```bash
-    git clone [https://github.com/viituux/biblioteca-flask.git](https://github.com/viituux/biblioteca-flask.git)
-    ```
+```bash
+git clone https://github.com/viituux/biblioteca-flask.git
+cd biblioteca-flask
+pip install flask flask_sqlalchemy
+python app.py
+```
 
-2.  **Entre na pasta do projeto:**
-    ```bash
-    cd biblioteca-flask
-    ```
-
-3.  **Instale as dependências (se necessário):**
-    ```bash
-    pip install flask flask_sqlalchemy
-    ```
-
-4.  **Execute a aplicação:**
-    ```bash
-    python app.py
-    ```
-
-5.  **Acesse no navegador:**
-    O projeto estará rodando em `http://127.0.0.1:5000`
+Acesse `http://127.0.0.1:5000`.
 
 ---
-Desenvolvido por **João** 🎓
+
+## Autor
+
+**João Victor Marques de Lima da Luz** - Desenvolvedor de Software | Full Stack - Manaus, AM
+
+[Portfólio](https://joao-victor-marques-full-stack-developer-prv548ur7x.openbot.site) · [LinkedIn](https://linkedin.com/in/joao-victor-marques) · [GitHub](https://github.com/viituux) · joaomarques210103@gmail.com
